@@ -1,0 +1,22 @@
+{
+  "name": "emensa/campus-dining",
+  "authors": [
+    {
+      "name": "Yasser Ait Jillali",
+      "homepage": "https://github.com/yasserait752-png"
+    },
+    {
+      "name": "Yasser Katayfji",
+      "homepage": "https://github.com/yasserkatayfji-dotcom"
+    }
+  ],
+  "description": "A campus dining web application built with PHP, BladeOne and MariaDB.",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.2",
+    "eftec/bladeone": "^4.19",
+    "ext-mysqli": "*",
+    "ext-json": "*",
+    "monolog/monolog": "^3.9"
+  }
+}
