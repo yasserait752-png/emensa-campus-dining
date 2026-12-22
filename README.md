@@ -4,6 +4,16 @@ A full-stack campus dining application that brings cafeteria menus, dietary info
 
 Built with **PHP 8.2+**, **MariaDB/MySQL**, **BladeOne** and **Monolog**. The project demonstrates how a relational database, an MVC application and a server-rendered interface work together to solve a practical problem.
 
+## Application preview
+
+Screenshots from the running E-Mensa application with sample menu data.
+
+![E-Mensa homepage and campus dining menu](docs/screenshots/menu.png)
+
+| Account login | Meal suggestion |
+| --- | --- |
+| ![E-Mensa login screen](docs/screenshots/login.png) | ![E-Mensa meal suggestion form](docs/screenshots/meal-suggestion.png) |
+
 ## What the application does
 
 | Feature | Description |
